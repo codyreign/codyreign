@@ -1,4 +1,4 @@
-## Hi, I’m Cody
+## Cody Serino
 
 I build desktop software and developer tools. My background is in software quality and test automation, and I bring that to the tools I make: a quick way to try them, clear limits, and tests for the behavior that matters.
 
